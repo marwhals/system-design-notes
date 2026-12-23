@@ -1,25 +1,8 @@
-# GPT generated list - Books on Software Architecture
-
-## Software Architecture Books
-
-- Designing Data-Intensive Applications* – Martin Kleppmann
-- Fundamentals of Software Architecture* – Mark Richards, Neal Ford
-- Building Evolutionary Architectures* – Neal Ford, Rebecca Parsons, Patrick Kua
-- Building Microservices – Sam Newman
-- Architecting for Scale – Lee Atchison
-- Machine Learning Design Patterns
-- Deciphering Data Architectures
-- Building Applications with AI Agents
-- AI Engineering
-- Creating Software with Modern Diagramming Techniques
-- Seven Databases in Seven Weeks
-- Reliable Machine Learning
-- Fundamentals of Data Engineering
-- Practical Statistics for Data Scientists
+# An old GPT generated list
 
 ---
 
-13. *Release It!: Design and Deploy Production-Ready Software* – Michael Nygard
+16. *Release It!: Design and Deploy Production-Ready Software* – Michael Nygard
 38. *Agile Software Architecture* – Michael Stal
 7. *Just Enough Software Architecture* – George Fairbanks
 3. *The Art of Software Architecture: Design Methods and Techniques* – Eric J. Braude
