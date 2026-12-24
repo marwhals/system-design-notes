@@ -1,0 +1,53 @@
+# Some Data Engineering Design Patterns
+
+Note: See Appendix in "Data Engineering Design Patterns".
+
+---
+
+- Data Ingestion Design Patterns
+  - Full Load
+  - Incremental Load
+  - Replication
+  - Data Compaction
+  - Data Readiness
+  - Event Driven
+- Error Management Design Patterns
+  - Unprocessable Records
+  - Duplicated Records
+  - Late Data
+  - Filtering
+  - Fault Tolerance
+- Idempotency
+  - Overwriting
+  - Updates
+  - Database
+  - Immutable Dataset
+- Data Value Design Patterns
+  - Data Enrichment
+  - Data Decoration
+  - Data Aggregation
+  - Sessionization
+  - Data Ordering
+- Data Flow Design Patterns
+  - Sequence
+  - Fan-In
+  - Fan-Out
+  - Orchestration
+- Data Security Design Patterns
+  - Data Removal
+  - Access Control
+  - Data Protection
+  - Connectivity
+- Data Storage Design Patterns
+  - Partitioning
+  - Records Organization
+  - Read Performance Optimization
+  - Data Representation
+- Data Quality Design Patterns
+  - Quality Enforcement
+  - Schema Consistency
+  - Quality Observation
+- Data Observability Design
+  - Data Detectors
+  - Time Detectors
+  - Data Lineage

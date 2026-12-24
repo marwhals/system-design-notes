@@ -15,12 +15,11 @@ TODO - explore what is available from Apache
 
 ---
 
-## ML Tools
+## ML
 
 - Python
   - Caffe / Caffe2
   - CNTK
-  - DL4J
   - Keras
   - Lasagne
   - mxnet
@@ -28,6 +27,8 @@ TODO - explore what is available from Apache
   - TensorFlow
   - Theano
   - Torch
+- Java 
+  - DL4J
 
 ---
 
